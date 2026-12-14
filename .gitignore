@@ -2,3 +2,4 @@
 .env
 .pulumi-home
 .pulumi-state
+__pycache__/
